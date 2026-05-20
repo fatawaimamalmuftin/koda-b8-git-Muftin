@@ -10,6 +10,6 @@ exports.sum = (num1, num2) => {
   return num1 + num2;
 };
 
-exports.minus = (num1, num2) => {
+exports.kurang = (num1, num2) => {
   return num1 - num2;
 };
