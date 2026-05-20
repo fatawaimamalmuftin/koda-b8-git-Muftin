@@ -1,7 +1,15 @@
-export const multiply = (num1,num2)=>{
-    return num1*num2
-}
+exports.multiply = (num1, num2) => {
+  return num1 * num2;
+};
 
-export const divide = (num1, num2)=>{
-    return num1/num2
-}
+exports.divide = (num1, num2) => {
+  return num1 / num2;
+};
+
+exports.sum = (num1, num2) => {
+  return num1 + num2;
+};
+
+exports.kurang = (num1, num2) => {
+  return num1 - num2;
+};

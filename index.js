@@ -1,7 +1,9 @@
-import { multiply, divide } from "./src/utils/calc.js";
+const { multiply, divide, kurang } = require("./src/utils/calc.js");
 
-const resultMultiply = multiply(10,5)
-const resultDivide = divide(10,2)
+const resultMultiply = multiply(10, 5);
+const resultDivide = divide(10, 2);
+const resultMinMin = kurang(10, 2);
 
-console.log(resultMultiply)
-console.log(resultDivide)
+console.log(resultMultiply);
+console.log(resultDivide);
+console.log(resultMinMin);
